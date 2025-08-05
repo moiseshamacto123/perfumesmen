@@ -1,0 +1,86 @@
+.titulo-seccion {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #1e1e1e;
+  margin-top: 30px;
+  font-family: 'Georgia', serif;
+}
+
+.table{
+    display: table;
+    width: 100%;
+    background-color: #050708;
+    margin: 20px auto;
+    border-radius: 15px;
+    border-collapse: collapse;
+    height: 50px;
+    text-align: center;
+    font-size: 25px;
+    color: whitesmoke;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+
+.row{
+  display: table-row;
+}
+
+.cell{
+  display: table-cell;
+  border: 2px solid rgb(253, 253, 253);
+  text-decoration: none;
+  vertical-align: middle;
+  width: 22.22%;
+  
+}
+
+.cell a{
+  text-decoration: none;
+  color: whitesmoke;
+
+}
+.cell a:hover {
+  background-color: brown; 
+}
+
+.grid-principal3{
+  /* propiedad importante */
+  display: grid; 
+  grid-template-columns: repeat(3,1fr);
+  gap: 30px;
+  justify-items: center;
+  align-items: start;
+}
+
+.imgtem{
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  border-radius: 50%;
+  display: block;
+  margin: auto;
+  
+}
+
+.item{
+  text-align: center;
+  max-width: 250px;
+ 
+}
+
+.subtitulo {
+  margin-top: 10px;
+  font-size: 25px;
+  color: #333;
+  font-family: Arial, sans-serif;
+  font-weight: 500;
+}
+
+.precio{
+  margin-top: 5px;
+  font-size: 25px;
+  color: #007b00;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+}
+
